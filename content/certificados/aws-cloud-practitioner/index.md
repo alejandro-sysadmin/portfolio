@@ -12,14 +12,14 @@ showDate: false
 
 <div style="display: flex; align-items: center; gap: 24px; margin-top: 10px; margin-bottom: 30px;">
   <img src="featured.png" style="width: 75px; flex-shrink: 0;" alt="Logo AWS">
-  <h1 style="font-size: 1.75rem; font-weight: 700; line-height: 1.3; margin: 0; text-align: left;">AWS Certified Solutions Architect</h1>
+  <h1 style="font-size: 1.75rem; font-weight: 700; line-height: 1.3; margin: 0; text-align: left;">AWS Certified Cloud Practitioner</h1>
 </div>
 
 * **Estado:** 🟢 Activo
 * **Obtención:** 2024-02-07
-* **Expiración:** 2027-02-07
+* **Expiración:** 2029-08-14
 * **ID Credencial:** 194d0ba60bc34814a3ef0941931f721d
-* **Verificación:** [Verificar en AWS](https://aws.amazon.com/verification)
+* **Verificación:** [Verificar en Credly](https://www.credly.com/badges/85daa0ea-ba59-476a-b719-f98581c8da77/public_url)
 
 <!--more-->
 
